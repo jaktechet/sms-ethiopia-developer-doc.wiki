@@ -1,13 +1,3 @@
-
-  body, err := ioutil.ReadAll(res.Body)
-  if err != nil {
-    fmt.Println(err)
-    return
-  }
-  fmt.Println(string(body))
-}
-```
-
 ## Python
 ### # Sending SMS to a Single Phone with Python
 ```python
