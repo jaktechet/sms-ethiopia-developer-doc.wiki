@@ -2,7 +2,7 @@
 
 This project demonstrates how to integrate an SMS service using various programming languages and frameworks. It includes implementations for sending SMS to single and multiple phone numbers via different API endpoints.
 
-## Table of Contents
+# Table of Contents
 
 - [SMS Service Integration](#sms-service-integration)
   - [Table of Contents](#table-of-contents)
