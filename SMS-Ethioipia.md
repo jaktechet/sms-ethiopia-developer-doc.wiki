@@ -1,1 +1,0 @@
-SMS Ethiopia - Developer Documentation
