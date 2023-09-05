@@ -13,8 +13,8 @@
 # Customization
 - Depending on your SMS service credential, you need to change the following placeholders:
   - your_single_url
-  - your_list_url" 
+  - your_list_url
   - your_username 
   - your_password
   - to
-  - text.
+  - text
