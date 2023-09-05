@@ -11,7 +11,6 @@
 - Choose the programming language and framework you are familiar with to send SMS to single or multiple phone numbers.
 
 # Customization
-# Customization
 Depending on your SMS service credential, you need to change the following placeholders:  
 - your_single_url
 - your_list_url" 
