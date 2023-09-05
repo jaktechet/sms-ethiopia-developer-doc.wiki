@@ -1,9 +1,6 @@
 ### # Sending SMS to a Single Phone with PHP - curl
 
 ```php
-
-$url = 'your_single_url';
-
 $curl = curl_init();
 
 curl_setopt_array($curl, array(
