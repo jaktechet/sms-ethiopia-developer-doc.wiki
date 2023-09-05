@@ -1,4 +1,4 @@
-### # Sending SMS to a Single Phone with Curl
+### # Sending SMS to a Single Phone with CSharp(C#)
 ```c#
 var client = new HttpClient();
 var request = new HttpRequestMessage(HttpMethod.Post, "your_single_url");
@@ -11,7 +11,7 @@ var response = await client.SendAsync(request);
 response.EnsureSuccessStatusCode();
 Console.WriteLine(await response.Content.ReadAsStringAsync());
 ```
-### # Sending SMS to a Multiple Phone with Curl
+### # Sending SMS to a Multiple Phone with CSharp(C#)
 ```c#
 var client = new HttpClient();
 var request = new HttpRequestMessage(HttpMethod.Post, "your_list_url");
