@@ -1,7 +1,5 @@
 ### # Sending SMS to a Single Phone with PHP - file_get_contents()
-
 ```php
-$url = 'your_single_url';
 $data = [
     'username' => 'your_username',
     'password' => 'your_password',
@@ -23,7 +21,7 @@ $contextOptions = [
 ];
 
 $context = stream_context_create($contextOptions);
-$response = file_get_contents($url, false, $context);
+$response = file_get_contents('your_single_url', false, $context);
 
 if ($response === false) {
     echo 'Request failed';
