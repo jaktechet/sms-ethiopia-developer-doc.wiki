@@ -53,6 +53,6 @@ $response = file_get_contents('your_list_url', false, $context);
 if ($response === false) {
     echo "Error fetching data.";
 } else {
-    echo $response;
+    // Handle the response as needed
 }
 ```
